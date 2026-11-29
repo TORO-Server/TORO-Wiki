@@ -42,7 +42,7 @@ seesaa: https://seesaawiki.jp/toro_server/d/Dynmap
 
 - <del>旧リンク</del> [新リンク](https://map.torosaba.net/)
 
-HTTPSに対応したため、map.torosaba.netからでもアクセスできるようになりました。[(お知らせ)](https://discord.com/channels/337838758441517057/***REMOVED***/***REMOVED***)
+HTTPSに対応したため、map.torosaba.netからでもアクセスできるようになりました。(お知らせ)
 
 <a id="content_2"></a>
 ## 使い方

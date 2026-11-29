@@ -55,7 +55,7 @@ seesaa: https://seesaawiki.jp/toro_server/d/%a5%d7%a5%e9%a5%b0%a5%a4%a5%f3%a1%a6
 | --- | --- | --- | --- |
 | <https://map.torosaba.net> | [Dynmap](../02_Plugins/Dynmap.md) | ワールドを2D/3Dで俯瞰した地図をウェブで見れる |  |
 | <https://toro-server.github.io/TOROpass-Wallet/> | TOROPassWallet | TOROPassの使用履歴を見れます | rupirupi\_ |
-| <https://sound.torosaba.net/> | [カスタムサウンド配布所](https://discord.com/channels/337838758441517057/***REMOVED***/***REMOVED***) | サーバー内で使えるカスタムサウンドを手に入れるコマンドを取得できる | rupirupi\_ |
+| <https://sound.torosaba.net/> | カスタムサウンド配布所 | サーバー内で使えるカスタムサウンドを手に入れるコマンドを取得できる | rupirupi\_ |
 | <https://github.com/TORO-Server/toronavi/> | TORONavi | カーナビ風に地図を表示するアプリ(開発中) | rupirupi\_ |
 | <https://status.torosaba.net/> | - | TOROServerと関連サービスの運用状況を確認できるサイト | MarumasaUSB |
 

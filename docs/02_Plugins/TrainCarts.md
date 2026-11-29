@@ -179,7 +179,7 @@ Attachment機能はトロッコ以外の乗り物で線路上を走行できる�
 
 ### 使いたい
 
-Discordの[#交通](https://discord.com/channels/337838758441517057/***REMOVED***)チャンネルで質問してみるか、[#リクエスト](https://discord.com/channels/337838758441517057/***REMOVED***)チャンネルに投げてみてください。
+Discordの[#交通](https://discord.gg/j7qKSPgSSt)チャンネルで質問してみるか、[#リクエスト](https://discord.gg/j7qKSPgSSt)チャンネルに投げてみてください。
 
 ### 運営向けガイド
 

@@ -46,8 +46,8 @@ TMCではTORO Serverで処罰されるようなこと以外であれば基本的
 
 | イベント名 | 実施日 | 主催者 | 場所 | 備考 |
 | --- | --- | --- | --- | --- |
-| 第２回 TMC闇鍋MIX | 2024/06/30 - 07/08 | barusugan | [TMC Discord](https://discord.com/channels/***REMOVED***/***REMOVED***) | テーマ：RPGの通常戦闘 |
-| 第１回 TMC闇鍋MIX | 2023/12/30 - 2024/01/09 | barusugan | [TMC Discord](https://discord.com/channels/***REMOVED***/***REMOVED***/***REMOVED***) |  |
+| 第２回 TMC闇鍋MIX | 2024/06/30 - 07/08 | barusugan | TMC Discord | テーマ：RPGの通常戦闘 |
+| 第１回 TMC闇鍋MIX | 2023/12/30 - 2024/01/09 | barusugan | TMC Discord |  |
 
 <a id="content_3"></a>
 ### 制作物
